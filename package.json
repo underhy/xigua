@@ -1,0 +1,16 @@
+{
+  "name": "auto-xiguachuangke",
+  "version": "1.0.0",
+  "description": "西瓜创客自动化脚本",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "login": "node index.js login"
+  },
+  "dependencies": {
+    "chrome-remote-interface": "^0.33.0"
+  },
+  "keywords": ["automation", "cdp", "xiguachuangke"],
+  "author": "",
+  "license": "MIT"
+}
